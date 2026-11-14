@@ -1,0 +1,4 @@
+start=2026-09-01
+width=280
+height=320
+opacity=215
