@@ -1,0 +1,5 @@
+start=2026-9-1
+width=320
+height=420
+opacity=225
+fontSize=16
